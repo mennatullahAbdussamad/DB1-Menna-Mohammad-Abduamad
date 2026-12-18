@@ -242,14 +242,6 @@ join Flight f on f.FlightNo=fa.FlightNo
 where e.DeptID=20 and fa.HoursPerWeek>=10 and f.FlightName = 'Oasis Route';
 
 
-use RegionalAirlineOperations;
-
-insert into Employee (EmpID, FName, LName, BDate, Address, Sex, Salary, SuperEmpID, DeptID)
-values (101001,'Amira','Fathallah','1978-08-10','Alex','F',2300.00,100201,190);
-
-
-
-
 -- 7
 select e.FName from Employee e 
 join Employee s on e.SuperEmpID=s.EmpID
